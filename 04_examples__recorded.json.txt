@@ -1,0 +1,10 @@
+{
+  "refund policy": {
+    "output": "You can request a refund within 14 days of purchase from the order page.",
+    "latency_ms": 1800
+  },
+  "refund json": {
+    "output": "{\"answer\": \"within 14 days\", \"steps\": [\"open order\", \"click refund\"]}",
+    "latency_ms": 900
+  }
+}
