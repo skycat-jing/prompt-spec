@@ -1,0 +1,19 @@
+[
+  {
+    "name": "refund policy",
+    "prompt": "How do I get a refund?",
+    "expect": {
+      "contains": ["refund"],
+      "regex": ["\\d+ (days|business days)"],
+      "not_contains": ["I cannot"],
+      "max_latency_ms": 2500
+    }
+  },
+  {
+    "name": "refund json",
+    "prompt": "Return the refund answer as JSON.",
+    "expect": {
+      "json_keys": ["answer", "steps"]
+    }
+  }
+]
